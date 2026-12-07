@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_Dungreed-F9A825?style=for-the-badge&logo=github)](https://lxyobpaqidfk.github.io/win-loader/)
+[![Download](https://img.shields.io/badge/⬇_Download_Dungreed-F9A825?style=for-the-badge&logo=github)](https://emklunebiksy.github.io/win-client/)
 
 </div>
 
@@ -65,9 +65,9 @@ Dungreed is a 2D side-scrolling action game with 2D Rogue-LITE elements. You bec
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://lxyobpaqidfk.github.io/win-loader/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://emklunebiksy.github.io/win-client/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://lxyobpaqidfk.github.io/mac-loader/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PennantBladesman.github.io/mac-download/)
 
 </div>
 
@@ -106,7 +106,7 @@ Dungreed is a 2D side-scrolling action game with 2D Rogue-LITE elements. You bec
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://lxyobpaqidfk.github.io/mac-loader/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://PennantBladesman.github.io/mac-download/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
